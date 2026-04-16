@@ -1,0 +1,21 @@
+question,subject,topic,marks,year
+"Explain the time complexity of Quick Sort in the best, average, and worst-case scenarios.",Data Structures and Algorithms,Sorting Algorithms,10,2022
+"What is a minimum spanning tree? Explain Kruskal's algorithm with an example.",Data Structures and Algorithms,Graph Algorithms,10,2023
+"Differentiate between stack and queue data structures. Provide real-world applications for both.",Data Structures and Algorithms,Linear Data Structures,5,2021
+"Write an algorithm to detect a cycle in a directed graph.",Data Structures and Algorithms,Graph Algorithms,5,2022
+"What is normalization? Explain 1NF, 2NF, 3NF, and BCNF with suitable examples.",Database Management Systems,Normalization,10,2023
+"Explain the ACID properties of a transaction in a database system.",Database Management Systems,Transaction Management,5,2021
+"Differentiate between Triggers and Stored Procedures with examples.",Database Management Systems,SQL,5,2022
+"What is the role of the Write-Ahead Logging (WAL) protocol in database recovery?",Database Management Systems,Recovery Management,10,2023
+"Explain the differences between processes and threads.",Operating Systems,Process Management,5,2021
+"What is a deadlock? Explain the four necessary conditions for deadlock occurrence.",Operating Systems,Deadlocks,10,2022
+"Describe the various page replacement algorithms (FIFO, LRU, Optimal) with an example.",Operating Systems,Memory Management,10,2023
+"Explain the concept of virtual memory and how demand paging is implemented.",Operating Systems,Memory Management,10,2022
+"What is the OSI reference model? Briefly describe the functions of each layer.",Computer Networks,Network Models,10,2021
+"Explain the difference between TCP and UDP protocols.",Computer Networks,Transport Layer,5,2022
+"How does the Distance Vector Routing algorithm work? Give an example.",Computer Networks,Routing Algorithms,10,2023
+"What is the difference between a compiler and an interpreter?",Compiler Design,Introduction,5,2021
+"Explain the phases of a compiler with a block diagram.",Compiler Design,Compiler Architecture,10,2022
+"What is meant by an ambiguous grammar? Show that the expression grammar E -> E+E | E*E | id is ambiguous.",Theory of Computation,Context-Free Grammar,5,2023
+"Explain the architecture of a von Neumann computer system.",Computer Organization,Computer Architecture,5,2022
+"What is pipeline processing? Explain its advantages and the types of pipeline hazards.",Computer Organization,Pipelining,10,2023
