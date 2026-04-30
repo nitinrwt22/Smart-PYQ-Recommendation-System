@@ -1,0 +1,61 @@
+question,subject,topic,marks,year
+"Define an Array and explain how elements are accessed using an index.",DSA,Array,2,2022
+"What is the time complexity of searching an element in a sorted array using binary search?",DSA,Array,2,2021
+"Explain the advantages of a Linked List over an Array.",DSA,Linked List,5,2023
+"Write a function to reverse a singly linked list.",DSA,Linked List,10,2020
+"State the difference between a Stack and a Queue.",DSA,Stack,2,2019
+"Explain the 'overflow' and 'underflow' conditions in a Stack implementation.",DSA,Stack,2,2022
+"How can a Stack be used to evaluate a postfix expression? Provide an example.",DSA,Stack,5,2021
+"Implement a Queue using two Stacks.",DSA,Queue,10,2024
+"Define a Binary Search Tree (BST).",DSA,Tree,2,2018
+"Explain the process of deleting a node from a Binary Search Tree when it has two children.",DSA,Tree,5,2023
+"Perform an In-order, Pre-order, and Post-order traversal on a given binary tree.",DSA,Tree,10,2022
+"What is a Graph? Differentiate between directed and undirected graphs.",DSA,Graph,2,2021
+"Explain Breadth First Search (BFS) algorithm with an example.",DSA,Graph,5,2019
+"Apply Dijkstra's algorithm to find the shortest path in a weighted graph.",DSA,Graph,10,2024
+"Compare the time complexities of Bubble Sort and Quick Sort.",DSA,Sorting,5,2020
+"Explain the concept of 'pivoting' in the Quick Sort algorithm.",DSA,Sorting,2,2023
+"Sort the following sequence using Merge Sort: [38, 27, 43, 3, 9, 82, 10].",DSA,Sorting,10,2021
+"What is the height of a balanced AVL tree with 'n' nodes?",DSA,Tree,2,2022
+"Write an algorithm to detect a cycle in a linked list.",DSA,Linked List,5,2024
+"Explain the application of priority queues in real-world scenarios.",DSA,Queue,5,2018
+"What is Database Normalization?",DBMS,Normalization,2,2023
+"Explain the concept of Functional Dependency in the context of DBMS.",DBMS,Normalization,2,2021
+"Differentiate between 2NF and 3NF with suitable examples.",DBMS,Normalization,5,2019
+"Normalize the given table schema up to Boyce-Codd Normal Form (BCNF).",DBMS,Normalization,10,2022
+"Define an Entity-Relationship (ER) Diagram.",DBMS,ER Diagram,2,2020
+"What are the different types of attributes in an ER model?",DBMS,ER Diagram,2,2022
+"Explain the concept of Weak Entity Set and how it is represented in an ER diagram.",DBMS,ER Diagram,5,2021
+"Draw an ER diagram for a University Management System including Entities like Student, Course, and Dept.",DBMS,ER Diagram,10,2024
+"State the ACID properties of a Transaction.",DBMS,Transactions,2,2018
+"Explain the concept of 'Atomicity' in Database Transactions.",DBMS,Transactions,2,2023
+"What is a Deadlock in a transaction? How is it detected?",DBMS,Transactions,5,2022
+"Explain the Two-Phase Locking (2PL) protocol for concurrency control.",DBMS,Transactions,10,2020
+"What is Database Indexing and why is it used?",DBMS,Indexing,2,2021
+"Differentiate between Clustered and Non-clustered indexing.",DBMS,Indexing,5,2019
+"Explain the structure of a B+ Tree and its role in indexing.",DBMS,Indexing,10,2023
+"What is a primary key? How does it differ from a unique key?",DBMS,Indexing,2,2022
+"Explain the 'Conflict Serializability' in transaction scheduling.",DBMS,Transactions,5,2018
+"What is the role of the Database Administrator (DBA)?",DBMS,Normalization,2,2020
+"Write SQL queries to find the second highest salary from an Employee table.",DBMS,Indexing,5,2024
+"Compare Relational Algebra and Relational Calculus.",DBMS,Normalization,5,2021
+"Define an Operating System and its primary functions.",Operating Systems,Deadlock,2,2022
+"What is a Deadlock? State the four necessary conditions for a deadlock to occur.",Operating Systems,Deadlock,5,2021
+"Explain the Banker's Algorithm for deadlock avoidance.",Operating Systems,Deadlock,10,2023
+"What is a Process Control Block (PCB)?",Operating Systems,Scheduling,2,2020
+"Explain the concept of Context Switching.",Operating Systems,Scheduling,2,2022
+"Differentiate between Preemptive and Non-preemptive scheduling.",Operating Systems,Scheduling,5,2019
+"Consider the following processes with their burst times: P1:6, P2:8, P3:7. Calculate the average waiting time using FCFS.",Operating Systems,Scheduling,10,2024
+"What is Paging in Memory Management?",Operating Systems,Paging,2,2018
+"Explain the concept of 'Thrashing' in an operating system.",Operating Systems,Paging,2,2023
+"Explain the difference between Internal and External Fragmentation.",Operating Systems,Memory Management,5,2021
+"Describe the working of the LRU (Least Recently Used) page replacement algorithm.",Operating Systems,Paging,10,2022
+"What is Virtual Memory?",Operating Systems,Memory Management,2,2021
+"Explain the concept of Segmentation in memory management.",Operating Systems,Memory Management,5,2019
+"How does the OS handle page faults? List the steps involved.",Operating Systems,Paging,5,2024
+"Compare FCFS, SJF, and Round Robin scheduling algorithms.",Operating Systems,Scheduling,10,2020
+"What is a Semaphore? Differentiate between Binary and Counting semaphores.",Operating Systems,Deadlock,5,2022
+"Explain the 'Belady’s Anomaly' in FIFO page replacement.",Operating Systems,Paging,2,2018
+"What are the advantages of using a Multiprogramming system?",Operating Systems,Scheduling,2,2023
+"Explain the RAID levels and their importance in disk management.",Operating Systems,Memory Management,10,2021
+"What is a Critical Section Problem? How is it solved using Peterson's solution?",Operating Systems,Scheduling,5,2019
